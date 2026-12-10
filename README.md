@@ -108,6 +108,25 @@ python3 .codebuddy/skills/create-markdown/scripts/parse_wechat.py examples/sampl
 
 适合沉淀排产、异常处理、需求确认等口头沟通；不用于替代正式审批文档，也不会补全记录中没有的事实。
 
+## AI 参与声明
+
+本项目的 Skill 文本、解析脚本与文档，部分由 AI 编程助手协助完成。所有提交均经人工审阅后提交，
+代码与文档的技术责任、许可证合规责任由维护者承担。
+
+AI 实质参与的提交，在提交信息末尾包含 `Assisted-by:` 尾注，例如：
+
+```
+Assisted-by: WorkBuddy:deepseek-v4.1
+```
+
+列出所有 AI 参与的提交：
+
+```bash
+git log --grep='Assisted-by:'
+```
+
+使用范围与责任边界详见 [AI_USAGE.md](.github/AI_USAGE.md)。
+
 ## License
 
 [MIT](LICENSE)
